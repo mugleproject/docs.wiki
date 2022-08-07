@@ -33,9 +33,6 @@ Check out our website, forum, and the mailing list:
 * [Forum](https://forum.mugle.org/)
 * [Mailing list](https://launchpad.net/~mimblewimble)
 
-Follow us on Twitter:
-* [Mugle Council account](https://twitter.com/muglecouncil)
-* [Retweeter bot](https://twitter.com/muglemw) collects mailing list posts.
 
 ## Philosophy
 
